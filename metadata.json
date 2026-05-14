@@ -1,0 +1,9 @@
+{
+  "name": "Devara-Kaadu: Sacred Grove Sentinel",
+  "description": "A Nature-Journal style app to discover, scan, and protect sacred groves. Where Faith Meets Forest.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
